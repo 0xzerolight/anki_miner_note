@@ -13,7 +13,7 @@ dev = [
     "anki==26.11",
     "playwright==1.66.1",
     "pytest==9.2.0",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
 ]
 
 [tool.uv]
